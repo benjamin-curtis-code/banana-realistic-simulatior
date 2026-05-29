@@ -1,7 +1,21 @@
 <html>
-<head>  
+<head>
 </head>
 <body>
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu4xztE6zw41el2vXxV-kCUzjHQ-iXWt1NiQ&s" width="300" height="300">
+  <script>
+    var URL = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu4xztE6zw41el2vXxV-kCUzjHQ-iXWt1NiQ&s"
+    var URLtwo = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAG8AwAMBIgACEQEDEQH/xAAVAAEBAAAAAAAAAAAAAAAAAAAAB//EABQQAQAAAAAAAAAAAAAAAAAAAAD/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AhoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/Z"
+    function regular(){
+      document.getElementById("inage").src = URL;
+    }
+    function regula(){
+      document.getElementById("inage").src = URLtwo;
+    }
+  </script>
+  <div>
+    <img id="inage" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJwAAACUCAMAAABRNbASAAAAMFBMVEX///8AAADy8vJGRkaGhoZZWVmDg4N5eXl9fX1sbGxeXl5nZ2d1dXVhYWFkZGRwcHBik7XhAAAA3UlEQVR4nO3OuXHDQBRAMdK35EP9d+uE4UZIvnbmoQIc5/l+PKOX1/M8yoFyqpwqp3bI3acfS+XUlfudfixdub/px9IOue/px9IOudv0Y6mcKqeu3GP6sVRO7ZD7mX4slVM75D6nH0vlVDlVTl25r+nHUjlVTpVT5VQ5VU7tkPuYfiyVU+VUOVVOlVM75N6mH0vlVDlVTpVT5VQ5VU6VU+VUOVVOlVPlVDlVTpVT5VQ5VU6VU+VUOVVOlVPlVDlVTpVT5VQ5VU6VU+VUOVVOlVPlVDlVTpVT5dTT5/4BFUsIlu8WE/4AAAAASUVORK5CYII=" width="300" height="300">
+  </div>
+  <button id="arcade" onclick="regular()">arcade</button>
+  <button id="relism" onclick="regula()">relsim</button>
 </body>
 </html>
